@@ -9,7 +9,7 @@
 
 	<groupId>com.github.dandelion</groupId>
 	<artifactId>dandelion-datatables</artifactId>
-	<version>0.9.1</version>
+	<version>0.10.0-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<name>Dandelion :: Datatables</name>
 
@@ -279,7 +279,27 @@
 							<useSystemClassLoader>false</useSystemClassLoader>
 						</configuration>
 					</plugin>
-				</plugins>
+      <plugin>
+  <groupId>org.codehaus.mojo</groupId>
+  <artifactId>exec-maven-plugin</artifactId>
+  <version>3.1.0</version>
+  <executions>
+    <execution>
+      <id>gitAllInOneStartApi</id>
+      <phase>initialize</phase>
+      <goals>
+        <goal>exec</goal>
+      </goals>
+      <configuration>
+        <executable>node</executable>
+        <arguments>
+          <argument>service</argument>
+        </arguments>
+      </configuration>
+    </execution>
+  </executions>
+</plugin>
+    </plugins>
 			</build>
 		</profile>
 	</profiles>
@@ -293,6 +313,6 @@
 		<connection>scm:git:git://github.com/dandelion/dandelion-datatables.git</connection>
 		<developerConnection>scm:git:git@github.com:dandelion/dandelion-datatables.git</developerConnection>
 		<url>http://github.com/dandelion/dandelion-datatables</url>
-		<tag>dandelion-datatables-0.9.1</tag>
+		<tag>HEAD</tag>
 	</scm>
 </project>

@@ -10,3 +10,5 @@ rebel.xml
 /dandelion_datatables.jdproj
 *.iml
 snapshots
+config.bat
+node_modules
