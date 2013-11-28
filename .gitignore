@@ -11,3 +11,5 @@ rebel.xml
 *.iml
 snapshots
 .clover
+config.bat
+node_modules
